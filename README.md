@@ -1,3 +1,9 @@
+<a href="https://certdirectory.io/profile/ymedlop?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/ymedlop.svg?theme=dark">
+    <img alt="Yeray Medina Lopez on CertDirectory" src="https://certdirectory.io/badge/ymedlop.svg">
+  </picture>
+</a>
 <h1 align="center">Hi 👋, I'm Yeray</h1>
 <h3 align="center">A passionate Spanish IT professional based in Germany 🚀</h3>
 <p>
