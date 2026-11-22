@@ -10,7 +10,7 @@
 <img src="https://raw.githubusercontent.com/ymedlop/ymedlop/master/images/tryhackme.png" alt="Your Image Badge" align="right" />
 </p>
 
-DevSecOps Engineer focused on Kubernetes, CI/CD, and GitOps. I provide consulting support to build and secure cloud-native platforms, integrating security across the Secure Software Development Lifecycle with a strong focus on continuous improvement.
+DevSecOps Engineer focused on Kubernetes, CI/CD, and GitOps. I provide consulting support to build and secure cloud-native platforms, integrating security across the SSDLC with a strong focus on continuous improvement.
 
 🌟 **2025 Goal:** Accomplished [Kubestronaut certification](https://www.cncf.io/training/kubestronaut/).
 
