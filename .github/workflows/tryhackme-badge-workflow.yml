@@ -1,8 +1,8 @@
 name: TryHackMe Update Badge
 on:
   schedule:
-    # Make it run every 6 hours
-    - cron: '0 */6 * * *'
+    # Make it run every 24 hours
+    - cron: '0 0 * * *'
   workflow_dispatch:
 jobs:
   tryhackme-badge-update:
@@ -16,6 +16,6 @@ jobs:
           committer_username: "ymedlop"
           committer_email: ""
           image_path: "./images/tryhackme.png"
-          use_static_image: "false"
+          use_static_image: "true"
           user_public_id: "4820972"
           GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
